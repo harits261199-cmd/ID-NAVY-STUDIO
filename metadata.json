@@ -1,0 +1,6 @@
+{
+  "name": "ID NAVY",
+  "description": "Multi-device online/offline AI command center with JARVIS & FRIDAY voices, naval tactical tools, maps, smart home, AR measurement, document converter, and media studio.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
